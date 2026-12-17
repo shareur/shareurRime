@@ -5,6 +5,16 @@
 
 ## [Unreleased]
 
+## 2026-12-17 — 适配 librime 1.18：`build/flypy.prism.bin` 升至 `Rime::Prism/5.0`
+
+### Changed
+
+- `build/flypy.prism.bin` 由官方包里的 `Rime::Prism/4.0` 重建为 `Rime::Prism/5.0`
+  （librime ≥ 1.18 判定 4.0 过旧会强制重建，缺字典源时直接失败）。
+  5.0 相对 4.0 只在元数据末尾多 4 字节 `max_key_length`，旧版 librime 读取时忽略该字段
+  （按源码推断，未在 1.17 实测），所以 5.0 在两边都能用。
+- `docs/03` 补充「prism 格式版本跟 librime 走」的说明与版本对照表。
+
 ## 2026-11-08 — 小鹤音形 10.26.11 码表核对、文档编号调整
 
 ### Changed

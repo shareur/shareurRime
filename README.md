@@ -11,7 +11,7 @@
 
 技术上以 [雾凇拼音](https://github.com/iDvel/rime-ice) 为底座，集成 [Easy Stream English](https://github.com/stevenspage/easy_stream_english) 英文整句补全，
 并挂接官方**小鹤音形 10.26.11**。适用于 [Rime](https://rime.im/) 各前端：macOS 鼠须管（Squirrel）、
-Windows 小狼毫（Weasel）、Linux ibus-rime / fcitx5-rime。纯文本配置、跨平台通用，在 librime 1.13 / Weasel 0.17.4 环境验证。
+Windows 小狼毫（Weasel）、Linux ibus-rime / fcitx5-rime。纯文本配置、跨平台通用；在 librime 1.18.0 / fcitx5-rime 5.1.17 环境验证。
 
 ## 特性
 
