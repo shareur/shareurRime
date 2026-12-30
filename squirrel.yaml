@@ -12,6 +12,12 @@
 # 要比共享目录的同名文件的 config_version 大才可以生效
 config_version: '2024-11-04'  # config_version: '1.0'
 
+# 写了 __patch 就不会再自动加载 squirrel.custom.yaml，所以在这里列出。
+# theme_local.yaml 是主题菜单（Ctrl+9）在本机的选择，不入库，放最后才能生效。
+__patch:
+  - squirrel.custom:/patch?
+  - theme_local:/squirrel?
+
 
 # options: last | default | _custom_
 # last: the last used latin keyboard layout

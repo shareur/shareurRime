@@ -22,6 +22,9 @@ sync/
 installation.yaml
 user.yaml
 
+# 主题菜单在本机的选择（lua/theme_switcher.lua 生成）
+theme_local.yaml
+
 # 旧备份包
 rime_yang.zip
 

@@ -27,6 +27,7 @@ switches:
 
 engine:
   processors:
+    - lua_processor@*theme_switcher  # 主题菜单（Ctrl+9）
     - ascii_composer
     - recognizer
     - key_binder

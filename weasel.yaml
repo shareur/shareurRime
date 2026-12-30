@@ -15,6 +15,12 @@
 # 部分选项需要将 Weasel 更新 16.0 及以上版本才能生效
 config_version: "2024-09-25"
 
+# 写了 __patch 就不会再自动加载 weasel.custom.yaml，所以在这里列出。
+# theme_local.yaml 是主题菜单（Ctrl+9）在本机的选择，不入库，放最后才能生效。
+__patch:
+  - weasel.custom:/patch?
+  - theme_local:/weasel?
+
 # [app_options]
 # 针对特定应用的设置
 app_options:

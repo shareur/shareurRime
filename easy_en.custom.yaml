@@ -3,4 +3,4 @@
 
 patch:
   translator/dictionary: easy_en.main
-  "engine/processors/@before 5": lua_processor@*easy_en*enter_no_space
+  "engine/processors/@before 6": lua_processor@*easy_en*enter_no_space
