@@ -5,6 +5,19 @@
 
 ## [Unreleased]
 
+### Added
+
+- 主题菜单：`Ctrl+9` 像切换方案一样切换皮肤，支持鼠须管、小狼毫、fcitx5-rime
+  （`lua/theme_switcher.lua`、`lua/theme_palettes.lua`）。16 个已启用方案和 `others/optional/` 的 7 个方案都已接入。
+  鼠须管、小狼毫尚未在真机验证。
+
+### Changed
+
+- `squirrel.yaml`、`weasel.yaml` 显式写出 `__patch`，在 `*.custom.yaml` 之后加载本机的 `theme_local.yaml`。
+- `weasel.custom.yaml`：自定义配色由覆盖改为追加，小狼毫自带的 38 套配色恢复可选；
+  删除不起作用的重复项 `color_scheme: WhiteAqua`，实际生效的仍是 `MacRoseoAlt`。
+- `easy_en.custom.yaml`：处理器插入位置由 5 改为 6，与新增的处理器对齐。
+
 ## 2026-12-17 — 适配 librime 1.18：`build/flypy.prism.bin` 升至 `Rime::Prism/5.0`
 
 ### Changed
